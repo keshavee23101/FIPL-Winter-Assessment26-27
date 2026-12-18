@@ -1,0 +1,7 @@
+# The core system uses the Python standard library only — nothing to install.
+# Python 3.10+ is required.
+#
+# If you enable the optional LLM extra (USE_LLM=1), add your provider SDK here,
+# for example:
+#   openai>=1.0
+#   anthropic>=0.39
